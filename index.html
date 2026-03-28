@@ -88,22 +88,23 @@
 
   <button class="btn-print no-print" onclick="window.print()">🖨️ Imprimer</button>
 
+   <button class="btn-reset no-print" onclick="localStorage.clear(); location.reload();">Réinitialiser</button>
+  <button class="btn-print no-print" onclick="window.print()">Imprimer</button>
+
   <script>
     const fields = document.querySelectorAll('[contenteditable="true"]');
 
-    // Restore saved content on load
     fields.forEach(field => {
       const saved = localStorage.getItem(field.id);
       if (saved) field.innerHTML = saved;
     });
 
-    // Save on every input
     fields.forEach(field => {
       field.addEventListener('input', () => {
         localStorage.setItem(field.id, field.innerHTML);
       });
     });
   </script>
-  
+
 </body>
 </html>

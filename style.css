@@ -215,3 +215,20 @@ body {
 .btn-print:hover {
   background: #3a7fc1;
 }
+
+.btn-reset {
+  position: fixed;
+  bottom: 20px;
+  right: 160px;
+  background: #e05c5c;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.btn-reset:hover {
+  background: #c04040;
+}
