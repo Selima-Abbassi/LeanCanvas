@@ -97,3 +97,32 @@ body {
   color: #888;
   gap: 2px;
 }
+.cell h2 {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--color-title);
+  margin-bottom: 8px;
+}
+
+.cell p {
+  font-size: 0.78rem;
+  color: #444;
+  line-height: 1.5;
+  margin-bottom: 6px;
+  font-style: italic;
+}
+
+.hint {
+  font-size: 0.72rem;
+  color: var(--color-hint);
+  font-style: normal;
+  display: block;
+  margin-top: 4px;
+  line-height: 1.4;
+}
+
+.cell-sub {
+  border-top: 1px dashed #ccc;
+  margin-top: auto;
+  padding-top: 10px;
+}
