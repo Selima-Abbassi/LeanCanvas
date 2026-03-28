@@ -8,15 +8,14 @@
   <link rel="stylesheet" href="print.css" media="print">
 </head>
 <body>
-<body>
   <div class="canvas-wrapper">
 
     <header class="canvas-header">
       <h1 class="canvas-title">Lean Canvas Model </h1>
-      <div class="project-name-box" contenteditable="true" spellcheck="false">Nom du projet</div>
+      <div class="project-name-box" contenteditable="true" spellcheck="false" id="project-name">Nom du projet</div>
       <div class="canvas-meta">
-        <span contenteditable="true" spellcheck="false">xx-xx-xxxx</span>
-        <span contenteditable="true" spellcheck="false">Itération #x</span>
+        <span contenteditable="true" spellcheck="false" id="meta-date">xx-xx-xxxx</span>
+        <span contenteditable="true" spellcheck="false" id="meta-iteration">Itération #x</span>
       </div>
     </header>
     
@@ -24,59 +23,59 @@
 
       <div class="cell cell-problemes">
         <h2>Problèmes</h2>
-        <div class="editable" contenteditable="true">Les 3 principaux problèmes que vous souhaitez résoudre</div>
+        <div class="editable" contenteditable="true" id="edit-problemes">Les 3 principaux problèmes que vous souhaitez résoudre</div>
         <div class="cell-sub">
-          <div class="cell-sub-title" contenteditable="true">Alternatives existantes</div>
+          <div class="cell-sub-title" contenteditable="true" id="edit-alternatives">Alternatives existantes</div>
         </div>
       </div>
 
       <div class="cell cell-solution">
         <h2>Solution</h2>
-        <div class="editable" contenteditable="true">Les 3 principales solutions apportées en réponse aux problèmes/besoins identifiés</div>
+        <div class="editable" contenteditable="true" id="edit-solution">Les 3 principales solutions apportées en réponse aux problèmes/besoins identifiés</div>
         <div class="cell-sub">
-          <div class="editable" contenteditable="true">Indicateurs de performance</div>
-          <div class="editable" contenteditable="true">Quels sont les indicateurs clés à surveiller en priorité pour vérifier la vigueur de votre activité ?</div>
+          <div class="editable" contenteditable="true" id="edit-indicateurs">Indicateurs de performance</div>
+          <div class="editable" contenteditable="true" id="edit-indicateurs-text">Quels sont les indicateurs clés à surveiller en priorité pour vérifier la vigueur de votre activité ?</div>
         </div>
       </div>
 
       <div class="cell cell-pvp">
         <h2>Proposition de valeur unique</h2>
-        <div class="editable" contenteditable="true">En quoi votre offre répond-elle efficacement aux besoins du marché ? En quoi est-elle différente et meilleure que les autres ?</div>
-        <div class="hint editable" contenteditable="true">Une bonne PVU met l'accent sur les avantages que vos clients en tirent grâce à votre produit.</div>
+        <div class="editable" contenteditable="true" id="edit-pvp">En quoi votre offre répond-elle efficacement aux besoins du marché ? En quoi est-elle différente et meilleure que les autres ?</div>
+        <div class="hint editable" contenteditable="true" id="edit-pvp-hint">Une bonne PVU met l'accent sur les avantages que vos clients en tirent grâce à votre produit.</div>
         <div class="cell-sub">
-          <div class="cell-sub-title" contenteditable="true">Votre "Pitch"</div>
+          <div class="cell-sub-title" contenteditable="true" id="edit-pitch">Votre "Pitch"</div>
         </div>
       </div>
 
       <div class="cell cell-avantage">
         <h2>Avantage compétitif</h2>
-        <div class="editable" contenteditable="true">Votre longueur d'avance sur la concurrence ? Un avantage qu'ils ne pourront pas copier facilement ?</div>
+        <div class="editable" contenteditable="true" id="edit-avantage">Votre longueur d'avance sur la concurrence ? Un avantage qu'ils ne pourront pas copier facilement ?</div>
         <div class="cell-sub">
-          <div class="cell-sub-title" contenteditable="true">Canaux</div>
-          <div class="editable" contenteditable="true">Par quels canaux de communication et de distribution passeriez-vous pour atteindre ces différents segments et leur faire connaître votre offre ?</div>
-          <div class="hint editable" contenteditable="true">Entrants et sortants ? Directs et indirects ?</div>
+          <div class="cell-sub-title" contenteditable="true" id="edit-canaux">Canaux</div>
+          <div class="editable" contenteditable="true" id="edit-canaux-text">Par quels canaux de communication et de distribution passeriez-vous pour atteindre ces différents segments et leur faire connaître votre offre ?</div>
+          <div class="hint editable" contenteditable="true" id="edit-canaux-hint">Entrants et sortants ? Directs et indirects ?</div>
         </div>
       </div>
 
       <div class="cell cell-segments">
         <h2>Segments de clients</h2>
-        <div class="editable" contenteditable="true">Qui sont vos clients ? Quels sont vos segments de clientèle ?</div>
-        <div class="hint editable" contenteditable="true">Un client est une personne qui paie pour votre produit. Vous ne pouvez pas concevoir et positionner efficacement un produit pour tout le monde.</div>
+        <div class="editable" contenteditable="true" id="edit-segments">Qui sont vos clients ? Quels sont vos segments de clientèle ?</div>
+        <div class="hint editable" contenteditable="true" id="edit-segments-hint">Un client est une personne qui paie pour votre produit. Vous ne pouvez pas concevoir et positionner efficacement un produit pour tout le monde.</div>
         <div class="cell-sub">
-          <div class="cell-sub-title" contenteditable="true">Utilisateurs pionniers</div>
+          <div class="cell-sub-title" contenteditable="true" id="edit-pionniers">Utilisateurs pionniers</div>
         </div>
       </div>
 
       <div class="cell cell-couts">
         <h2>Coûts</h2>
-        <div class="editable" contenteditable="true">Quels sont les coûts (ponctuels et récurrents) liés au lancement et au fonctionnement de votre activité ?</div>
-        <div class="hint editable" contenteditable="true">Coûts d'acquisition des clients<br>Coûts de distribution, etc.</div>
+        <div class="editable" contenteditable="true" id="edit-couts">Quels sont les coûts (ponctuels et récurrents) liés au lancement et au fonctionnement de votre activité ?</div>
+        <div class="hint editable" contenteditable="true" id="edit-couts-hint">Coûts d'acquisition des clients<br>Coûts de distribution, etc.</div>
       </div>
 
       <div class="cell cell-revenus">
         <h2>Sources de revenus</h2>
-        <div class="editable" contenteditable="true">D'où vient l'argent ? Qui paie ?</div>
-        <div class="hint editable" contenteditable="true">Modèle de revenus<br>Valeur du temps de vie<br>Recettes<br>Marge brute</div>
+        <div class="editable" contenteditable="true" id="edit-revenus">D'où vient l'argent ? Qui paie ?</div>
+        <div class="hint editable" contenteditable="true" id="edit-revenus-hint">Modèle de revenus<br>Valeur du temps de vie<br>Recettes<br>Marge brute</div>
       </div>
 
     </div>
@@ -88,6 +87,23 @@
   </div>
 
   <button class="btn-print no-print" onclick="window.print()">🖨️ Imprimer</button>
-</body>
+
+  <script>
+    const fields = document.querySelectorAll('[contenteditable="true"]');
+
+    // Restore saved content on load
+    fields.forEach(field => {
+      const saved = localStorage.getItem(field.id);
+      if (saved) field.innerHTML = saved;
+    });
+
+    // Save on every input
+    fields.forEach(field => {
+      field.addEventListener('input', () => {
+        localStorage.setItem(field.id, field.innerHTML);
+      });
+    });
+  </script>
+  
 </body>
 </html>
