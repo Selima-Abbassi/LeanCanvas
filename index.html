@@ -8,104 +8,109 @@
   <link rel="stylesheet" href="print.css" media="print">
 </head>
 <body>
+
   <div class="canvas-wrapper">
 
     <header class="canvas-header">
-      <h1 class="canvas-title">Lean Canvas Model </h1>
-      <div class="project-name-box" contenteditable="true" spellcheck="false" id="project-name">Nom du projet</div>
+      <h1 class="canvas-title">Lean Canvas Model</h1>
+      <div class="project-name-box" contenteditable="true" spellcheck="false" id="project-name"></div>
       <div class="canvas-meta">
         <span contenteditable="true" spellcheck="false" id="meta-date">xx-xx-xxxx</span>
-        <span contenteditable="true" spellcheck="false" id="meta-iteration">Itération #x</span>
+        <span contenteditable="true" spellcheck="false" id="meta-iter">Itération #x</span>
       </div>
     </header>
-    
-     <div class="canvas-grid">
 
-      <div class="cell cell-problemes">
-        <h2>Problèmes</h2>
-        <div class="editable" contenteditable="true" id="edit-problemes">Les 3 principaux problèmes que vous souhaitez résoudre</div>
+    <div class="canvas-grid">
+
+      <div class="cell">
+        <span class="section-tag tag-problem">Problème</span>
+        <div class="cell-title">Problèmes</div>
+        <div class="editable" contenteditable="true" spellcheck="false" id="e-prob">Les 3 principaux problèmes que vous souhaitez résoudre</div>
         <div class="cell-sub">
           <div class="cell-sub-title">Alternatives existantes</div>
-          <div class="sub-input" contenteditable="true" spellcheck="false" id="edit-alternatives" data-placeholder="Décrivez les alternatives actuelles..."></div>
+          <div class="sub-input" contenteditable="true" spellcheck="false" id="e-alt" data-placeholder="Décrivez les alternatives actuelles..."></div>
         </div>
       </div>
 
-      <div class="cell cell-solution">
-        <h2>Solution</h2>
-        <div class="editable" contenteditable="true" id="edit-solution">Les 3 principales solutions apportées en réponse aux problèmes/besoins identifiés</div>
+      <div class="cell">
+        <span class="section-tag tag-solution">Solution</span>
+        <div class="cell-title">Solution</div>
+        <div class="editable" contenteditable="true" spellcheck="false" id="e-sol">Les 3 principales solutions apportées en réponse aux problèmes identifiés</div>
         <div class="cell-sub">
-          <div class="editable" contenteditable="true" id="edit-indicateurs">Indicateurs de performance</div>
-          <div class="editable" contenteditable="true" id="edit-indicateurs-text">Quels sont les indicateurs clés à surveiller en priorité pour vérifier la vigueur de votre activité ?</div>
+          <div class="cell-sub-title">Indicateurs de performance</div>
+          <div class="sub-input" contenteditable="true" spellcheck="false" id="e-kpi" data-placeholder="Ex: taux de rétention, MRR..."></div>
         </div>
       </div>
 
-      <div class="cell cell-pvp">
-        <h2>Proposition de valeur unique</h2>
-        <div class="editable" contenteditable="true" id="edit-pvp">En quoi votre offre répond-elle efficacement aux besoins du marché ? En quoi est-elle différente et meilleure que les autres ?</div>
-        <div class="hint editable" contenteditable="true" id="edit-pvp-hint">Une bonne PVU met l'accent sur les avantages que vos clients en tirent grâce à votre produit.</div>
+      <div class="cell">
+        <span class="section-tag tag-value">Valeur</span>
+        <div class="cell-title">Proposition de valeur unique</div>
+        <div class="editable" contenteditable="true" spellcheck="false" id="e-pvp">En quoi votre offre répond-elle efficacement aux besoins du marché ? En quoi est-elle différente et meilleure ?</div>
+        <div class="hint-text" contenteditable="true" spellcheck="false" id="e-pvp-hint">Une bonne PVU met l'accent sur les avantages que vos clients en tirent grâce à votre produit.</div>
         <div class="cell-sub">
           <div class="cell-sub-title">Votre "Pitch"</div>
-          <div class="sub-input" contenteditable="true" spellcheck="false" id="edit-pitch" data-placeholder="Résumez votre projet en 1 ou 2 phrases..."></div>
+          <div class="sub-input" contenteditable="true" spellcheck="false" id="e-pitch" data-placeholder="Résumez votre projet en 1 ou 2 phrases..."></div>
         </div>
       </div>
 
-      <div class="cell cell-avantage">
-        <h2>Avantage compétitif</h2>
-        <div class="editable" contenteditable="true" id="edit-avantage">Votre longueur d'avance sur la concurrence ? Un avantage qu'ils ne pourront pas copier facilement ?</div>
+      <div class="cell">
+        <span class="section-tag tag-advantage">Avantage</span>
+        <div class="cell-title">Avantage compétitif</div>
+        <div class="editable" contenteditable="true" spellcheck="false" id="e-adv">Votre longueur d'avance sur la concurrence ? Un avantage qu'ils ne pourront pas copier facilement ?</div>
         <div class="cell-sub">
-          <div class="cell-sub-title" contenteditable="true" id="edit-canaux">Canaux</div>
-          <div class="editable" contenteditable="true" id="edit-canaux-text">Par quels canaux de communication et de distribution passeriez-vous pour atteindre ces différents segments et leur faire connaître votre offre ?</div>
-          <div class="hint editable" contenteditable="true" id="edit-canaux-hint">Entrants et sortants ? Directs et indirects ?</div>
+          <div class="cell-sub-title">Canaux</div>
+          <div class="sub-input" contenteditable="true" spellcheck="false" id="e-chan" data-placeholder="Ex: réseaux sociaux, bouche à oreille..."></div>
+          <div class="hint-text" contenteditable="true" spellcheck="false" id="e-chan-hint">Entrants et sortants ? Directs et indirects ?</div>
         </div>
       </div>
 
-      <div class="cell cell-segments">
-        <h2>Segments de clients</h2>
-        <div class="editable" contenteditable="true" id="edit-segments">Qui sont vos clients ? Quels sont vos segments de clientèle ?</div>
-        <div class="hint editable" contenteditable="true" id="edit-segments-hint">Un client est une personne qui paie pour votre produit. Vous ne pouvez pas concevoir et positionner efficacement un produit pour tout le monde.</div>
+      <div class="cell" style="border-right: none">
+        <span class="section-tag tag-segment">Segment</span>
+        <div class="cell-title">Segments de clients</div>
+        <div class="editable" contenteditable="true" spellcheck="false" id="e-seg">Qui sont vos clients ? Quels sont vos segments de clientèle ?</div>
+        <div class="hint-text" contenteditable="true" spellcheck="false" id="e-seg-hint">Un client est une personne qui paie pour votre produit. Vous ne pouvez pas positionner un produit pour tout le monde.</div>
         <div class="cell-sub">
           <div class="cell-sub-title">Utilisateurs pionniers</div>
-          <div class="sub-input" contenteditable="true" spellcheck="false" id="edit-pionniers" data-placeholder="Décrivez vos premiers utilisateurs cibles..."></div>
+          <div class="sub-input" contenteditable="true" spellcheck="false" id="e-pio" data-placeholder="Décrivez vos premiers utilisateurs cibles..."></div>
         </div>
       </div>
 
       <div class="cell cell-couts">
-        <h2>Coûts</h2>
-        <div class="editable" contenteditable="true" id="edit-couts">Quels sont les coûts (ponctuels et récurrents) liés au lancement et au fonctionnement de votre activité ?</div>
-        <div class="hint editable" contenteditable="true" id="edit-couts-hint">Coûts d'acquisition des clients<br>Coûts de distribution, etc.</div>
+        <span class="section-tag tag-cost">Coûts</span>
+        <div class="cell-title">Coûts</div>
+        <div class="editable" contenteditable="true" spellcheck="false" id="e-cost">Quels sont les coûts (ponctuels et récurrents) liés au lancement et au fonctionnement de votre activité ?</div>
+        <div class="hint-text" contenteditable="true" spellcheck="false" id="e-cost-hint">Coûts d'acquisition des clients · Coûts de distribution, etc.</div>
       </div>
 
       <div class="cell cell-revenus">
-        <h2>Sources de revenus</h2>
-        <div class="editable" contenteditable="true" id="edit-revenus">D'où vient l'argent ? Qui paie ?</div>
-        <div class="hint editable" contenteditable="true" id="edit-revenus-hint">Modèle de revenus<br>Valeur du temps de vie<br>Recettes<br>Marge brute</div>
+        <span class="section-tag tag-revenue">Revenus</span>
+        <div class="cell-title">Sources de revenus</div>
+        <div class="editable" contenteditable="true" spellcheck="false" id="e-rev">D'où vient l'argent ? Qui paie ?</div>
+        <div class="hint-text" contenteditable="true" spellcheck="false" id="e-rev-hint">Modèle de revenus · Valeur du temps de vie · Recettes · Marge brute</div>
       </div>
 
     </div>
+
     <div class="canvas-footer">
-      <span class="label-produit">PRODUIT</span>
-      <span class="label-marche">MARCHÉ</span>
+      <span class="label-produit">Produit</span>
+      <span class="label-marche">Marché</span>
     </div>
 
   </div>
 
-  <button class="btn-print no-print" onclick="window.print()">🖨️ Imprimer</button>
+  <div class="edit-hint">Cliquez sur n'importe quel champ pour le modifier · Les modifications sont sauvegardées automatiquement</div>
 
-   <button class="btn-reset no-print" onclick="localStorage.clear(); location.reload();">Réinitialiser</button>
-  <button class="btn-print no-print" onclick="window.print()">Imprimer</button>
+  <div class="btn-row">
+    <button class="btn-reset no-print" onclick="if(confirm('Réinitialiser tout le contenu ?')){localStorage.clear();location.reload()}">Réinitialiser</button>
+    <button class="btn-print no-print" onclick="window.print()">Imprimer</button>
+  </div>
 
   <script>
     const fields = document.querySelectorAll('[contenteditable="true"]');
-
-    fields.forEach(field => {
-      const saved = localStorage.getItem(field.id);
-      if (saved) field.innerHTML = saved;
-    });
-
-    fields.forEach(field => {
-      field.addEventListener('input', () => {
-        localStorage.setItem(field.id, field.innerHTML);
-      });
+    fields.forEach(f => {
+      const saved = localStorage.getItem(f.id);
+      if (saved) f.innerHTML = saved;
+      f.addEventListener('input', () => localStorage.setItem(f.id, f.innerHTML));
     });
   </script>
 

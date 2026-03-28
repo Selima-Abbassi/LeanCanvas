@@ -10,34 +10,53 @@
     padding: 0;
   }
 
-  .btn-print,
-  .no-print {
+  .no-print,
+  .edit-hint {
     display: none !important;
   }
 
   .canvas-wrapper {
-    width: 100%;
-    box-shadow: none;
+    border-radius: 0;
     border: none;
-    page-break-inside: avoid;
+    box-shadow: none;
+    width: 100%;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .canvas-header {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .canvas-footer {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .section-tag {
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }
 
   .cell {
-    min-height: 120px;
+    min-height: 100px;
     padding: 8px;
-    font-size: 0.7rem;
-    -webkit-print-color-adjust: exact;
-    print-color-adjust: exact;
+    page-break-inside: avoid;
   }
 
-  .cell h2 {
-    font-size: 0.75rem;
+  .cell-title {
+    font-size: 0.72rem;
   }
 
-  .cell p,
-  .hint {
+  .editable,
+  .sub-input {
     font-size: 0.65rem;
+    border: none;
+    font-style: normal;
+  }
+
+  .hint-text {
+    font-size: 0.6rem;
   }
 }
