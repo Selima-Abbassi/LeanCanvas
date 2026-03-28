@@ -1,0 +1,13 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --border: 1px solid #b0b0a8;
+  --border-dashed: 2px dashed #5b9bd5;
+  --font: 'Segoe UI', Arial, sans-serif;
+  --color-hint: #8a8a80;
+  --color-title: #1a1a18;
+}
