@@ -126,3 +126,36 @@ body {
   margin-top: auto;
   padding-top: 10px;
 }
+
+.canvas-footer {
+  display: flex;
+  justify-content: space-around;
+  padding: 8px 20px;
+  border-top: var(--border);
+}
+
+.label-produit,
+.label-marche {
+  color: #5b9bd5;
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.btn-print {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #5b9bd5;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.btn-print:hover {
+  background: #3a7fc1;
+}
