@@ -26,5 +26,39 @@ body {
   width: 100%;
   max-width: 1100px;
   border: 1px solid #ccc;
-  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.canvas-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 12px 20px;
+  border-bottom: var(--border);
+}
+
+.canvas-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--color-title);
+  min-width: 140px;
+}
+
+.project-name-box {
+  flex: 1;
+  text-align: center;
+  font-size: 1rem;
+  color: #555;
+  background: #f0f0ea;
+  padding: 6px 12px;
+  border: var(--border);
+}
+
+.canvas-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  font-size: 0.75rem;
+  color: #888;
+  gap: 2px;
 }
