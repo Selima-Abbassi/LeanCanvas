@@ -115,6 +115,55 @@ body {
   padding-top: 10px;
 }
 
+.editable {
+  font-size: 0.78rem;
+  color: #444;
+  line-height: 1.5;
+  margin-bottom: 6px;
+  font-style: italic;
+  min-height: 20px;
+  outline: none;
+  border-radius: 3px;
+  padding: 2px 4px;
+  transition: background 0.15s, box-shadow 0.15s;
+  cursor: text;
+}
+
+.editable:focus {
+  background: #f0f7ff;
+  box-shadow: 0 0 0 1px #5b9bd5;
+}
+
+.editable:empty::before {
+  content: "Cliquez pour modifier...";
+  color: #bbb;
+  font-style: italic;
+}
+
+.cell-sub-title {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #1a1a18;
+  margin-bottom: 4px;
+  outline: none;
+  border-radius: 3px;
+  padding: 2px 4px;
+  cursor: text;
+  transition: background 0.15s, box-shadow 0.15s;
+}
+
+.cell-sub-title:focus {
+  background: #f0f7ff;
+  box-shadow: 0 0 0 1px #5b9bd5;
+}
+
+.cell-sub-title:empty::before {
+  content: "Cliquez pour modifier...";
+  color: #bbb;
+  font-weight: 400;
+  font-style: italic;
+}
+
 .canvas-footer {
   display: flex;
   justify-content: space-around;
