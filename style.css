@@ -37,6 +37,41 @@ body {
   border-bottom: var(--border);
 }
 
+.canvas-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  border-left: var(--border);
+  border-top: var(--border);
+  position: relative;
+}
+
+.canvas-grid::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  border-left: var(--border-dashed);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.cell {
+  border-right: var(--border);
+  border-bottom: var(--border);
+  padding: 14px;
+  min-height: 220px;
+  display: flex;
+  flex-direction: column;
+}
+
+.cell-couts {
+  grid-column: span 3;
+}
+
+.cell-revenus {
+  grid-column: span 2;
+}
 .canvas-title {
   font-size: 1.4rem;
   font-weight: 700;
