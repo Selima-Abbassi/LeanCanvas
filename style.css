@@ -85,6 +85,25 @@ body {
   color: #888;
   gap: 2px;
 }
+
+.project-name-box:focus {
+  outline: none;
+  background: #f0f7ff;
+  box-shadow: 0 0 0 1px #5b9bd5;
+}
+
+.canvas-meta span {
+  cursor: text;
+  border-radius: 3px;
+  padding: 1px 3px;
+}
+
+.canvas-meta span:focus {
+  outline: none;
+  background: #f0f7ff;
+  box-shadow: 0 0 0 1px #5b9bd5;
+}
+
 .cell h2 {
   font-size: 0.88rem;
   font-weight: 700;
